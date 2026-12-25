@@ -1,25 +1,27 @@
-# Hi, I am Godspower Government
+# Hi, I am Godspower Government 👋
 
-I study computer science at Texas State University and expect to graduate in May 2028. I am looking for a **Summer 2027 software engineering internship** in the Austin area or remotely.
+**I am looking for a Summer 2027 software engineering internship in the Austin area or remotely.**
 
-I enjoy building backend services and command-line tools. One question I have been exploring is how an application can tell what a signed-in user is allowed to do.
+I study computer science at Texas State University and expect to graduate in May 2028. I build backend services in Python and command-line tools in C++.
 
-## Projects
+## 🔐 Entivra
 
-### Entivra · Python, FastAPI, PostgreSQL, SQLAlchemy
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` · In development · Private repository
 
-I am building an API for authentication and software licensing. The source code is private.
+I am building an API that lets developers manage sign-ins and software licenses. One question shaped the design. What happens when a developer needs to turn off a license temporarily?
+
+I built two separate actions. **Suspension** lets a developer pause access and restore it later. **Revocation** permanently disables the license.
 
 - Implemented registration and login with password hashing and JSON Web Tokens.
 - Added ownership checks so developers can manage only their own applications and licenses.
-- Built license verification with expiration checks, temporary suspension and permanent revocation.
+- Ran 12 security and functionality checks, including a test that confirmed a modified license key no longer matched its stored hash.
 
-One design decision was how to handle a suspended license differently from a revoked one. A suspended license can be restored. The API prevents a revoked license from being reactivated.
+## 💻 Task Tracker CLI
 
-### [Task Tracker CLI](https://github.com/GodspowerG/Task-Tracker-CLI) · C++
+`C++` · [View the project](https://github.com/GodspowerG/Task-Tracker-CLI) · [Read the source code](https://github.com/GodspowerG/Task-Tracker-CLI/blob/main/main.cpp)
 
-I built a terminal app that lets users add, list, complete and delete tasks. It loads tasks from a text file into a C++ vector and saves changes between sessions.
+I built a terminal app to add, list, complete and delete tasks. Each command loads the saved list into a C++ vector. Changes are written back to a text file so the tasks are still there the next time the program runs.
 
-## Beyond code
+## 🎸 Beyond code
 
 I play bass, drums and piano. Playing bass inspired **BassCipher**, an early project exploring how to line up bass notes with song lyrics.
